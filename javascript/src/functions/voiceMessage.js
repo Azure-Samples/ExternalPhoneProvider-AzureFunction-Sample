@@ -6,7 +6,7 @@
 // The separator brackets the passcode instead of only sitting between its digits: without a
 // leading one the first digit runs straight into the preceding word ("code one") and is easy
 // to miss, which is especially unforgiving when the message language is not the listener's.
-const DIGIT_SEPARATOR = ', ';
+const DIGIT_SEPARATOR = '. ';
 
 function buildVoiceMessage(message, otp) {
     if (!otp) return `${message} ${message}`;
