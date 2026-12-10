@@ -158,6 +158,10 @@ hosts accessible only from the local machine; Easy Auth runs in Azure.
 
 For manual deployment:
 
+Use the [step-by-step manual endpoint guide](MANUAL-ENDPOINT-SETUP.md) to create a new Linux
+Premium endpoint through the portals and Graph Explorer without the setup script.
+The checklist below summarizes the requirements for other custom deployments.
+
 1. [Build or download the matching package](../TECHNICAL.md#download-a-function-zip).
 2. Configure the runtime, settings, storage, managed identities, and Key Vault reference.
 3. Apply the Easy Auth configuration below before opening the endpoint.

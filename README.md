@@ -57,6 +57,7 @@ Follow the **[deployment guide](docs/GETTING-STARTED.md)**:
 | Task | Guide |
 | --- | --- |
 | Deploy or rerun setup | [Setup reference](setup/docs/README.md) |
+| Create an endpoint without the setup script | [Manual endpoint setup](docs/MANUAL-ENDPOINT-SETUP.md) |
 | Configure provider access | [Configuration and validation](docs/ONBOARDING.md) |
 | Understand settings and provider behavior | [Technical reference](TECHNICAL.md) |
 | Resolve a problem | [Troubleshooting](setup/docs/Troubleshooting.md) |

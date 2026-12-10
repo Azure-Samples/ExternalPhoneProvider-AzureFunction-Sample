@@ -5,6 +5,7 @@
 ## Deploy and configure
 
 - [Deployment guide](GETTING-STARTED.md)
+- [Manual endpoint setup without the setup script](MANUAL-ENDPOINT-SETUP.md)
 - [Customer BYOT setup: SMS and voice by using APIs](Set%20up%20SMS%20and%20voice%20with%20your%20own%20telephony%20provider%20by%20using%20APIs%20-%20BYOT.md)
 - [Provider configuration and endpoint validation](ONBOARDING.md)
 - [Setup reference](../setup/docs/README.md)
