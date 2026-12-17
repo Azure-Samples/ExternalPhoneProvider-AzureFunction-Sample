@@ -8,7 +8,7 @@ This reference describes the shipped runtimes, packages, settings, and provider 
 
 | Runtime | Azure target | Guide |
 | --- | --- | --- |
-| JavaScript | Node.js 22, Functions v4 | [JavaScript](javascript/README.md) |
+| JavaScript | Node.js 24, Functions v4 | [JavaScript](javascript/README.md) |
 | C# | .NET 10 isolated worker, Functions v4 | [C#](dotnet/README.md) |
 | Python | Python 3.11, Functions v4 | [Python](python/README.md) |
 
@@ -60,7 +60,7 @@ Run the selected script from the repository root:
 
 | Runtime | Prerequisites | Command | Output |
 | --- | --- | --- | --- |
-| JavaScript | PowerShell 7+, Node.js 20 or 22, npm | `.\package-javascript.ps1` | `artifacts/javascript/released-package.zip` |
+| JavaScript | PowerShell 7+, Node.js 24, npm | `.\package-javascript.ps1` | `artifacts/javascript/released-package.zip` |
 | C# | PowerShell 7+, .NET 10 SDK | `.\package-dotnet.ps1` | `artifacts/dotnet/released-package.zip` |
 | Python | Linux x64, PowerShell 7+, Python 3.11, pip | `.\package-python.ps1` | `artifacts/python/released-package.zip` |
 
@@ -183,7 +183,7 @@ placeholders and never obtains credential values. Customers upload real enabled 
 after deployment. No outbound OAuth identity is created for this mode.
 
 Additional provider-specific non-secret settings come from
-[`deployment.environmentVariables`](docs/BRING-YOUR-OWN-PROVIDER.md#additional-non-secret-settings).
+[`deployment.environmentVariables`](docs/Telephony%20provider%20guide-%20Bring%20Your%20Own%20Telephony%20%28BYOT%29.md#appendix-b-additional-non-secret-settings).
 These supplement, but cannot override, shared runtime or authentication settings.
 
 ### Local settings and Azure settings
@@ -273,7 +273,7 @@ after changes.
 
 ## Extend the sample
 
-Use the existing provider interfaces and [add a provider](docs/BRING-YOUR-OWN-PROVIDER.md).
+Use the existing provider interfaces and follow the [Telephony provider guide (BYOT)](docs/Telephony%20provider%20guide-%20Bring%20Your%20Own%20Telephony%20%28BYOT%29.md).
 For another runtime, implement the [HTTP contract](docs/CONTRACT.md) and
 [log schema](docs/LOGGING.md), add matching tests, and integrate with
 [CI](.github/workflows/ci.yml).
