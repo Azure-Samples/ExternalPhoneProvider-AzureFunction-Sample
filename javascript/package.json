@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "OTP delivery endpoint with configurable provider adapters",
   "main": "src/functions/*.js",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "start": "func start",
     "test": "node --test"
