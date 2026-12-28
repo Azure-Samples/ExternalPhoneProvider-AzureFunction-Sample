@@ -4,6 +4,8 @@ param tenantId string
 param applicationId string
 param callerApplicationId string
 param deployerObjectId string
+@allowed(['User', 'Group', 'ServicePrincipal', 'ForeignGroup', 'Device'])
+param deployerPrincipalType string = 'User'
 param tokenVersion int
 param providerSettings object
 param packageBlobName string
@@ -296,7 +298,7 @@ resource packageUploadRole 'Microsoft.Authorization/roleAssignments@2022-04-01' 
   scope: storage
   properties: {
     principalId: deployerObjectId
-    principalType: 'User'
+    principalType: deployerPrincipalType
     roleDefinitionId: blobDataContributorRoleId
   }
 }
@@ -316,7 +318,7 @@ resource vaultWriteRole 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   scope: vault
   properties: {
     principalId: deployerObjectId
-    principalType: 'User'
+    principalType: deployerPrincipalType
     roleDefinitionId: keyVaultSecretsOfficerRoleId
   }
 }
@@ -326,7 +328,7 @@ resource vaultCertificateRole 'Microsoft.Authorization/roleAssignments@2022-04-0
   scope: vault
   properties: {
     principalId: deployerObjectId
-    principalType: 'User'
+    principalType: deployerPrincipalType
     roleDefinitionId: keyVaultCertificatesOfficerRoleId
   }
 }
